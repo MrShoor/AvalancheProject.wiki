@@ -6,11 +6,11 @@ Rendering a scene, requires MainRender to perform binding to a window, followed 
 ## Methods and  Properties
 
 ### Time related
-* [function ProcessTimerEvents](#ProcessTimerEvents)
-* [function UpdateStatesInterval](#UpdateStatesInterval)
-* [function Time64](#Time64)
-* [function Time](#Time)
-* [function BindTime](#BindTime64)
+* [function ProcessTimerEvents](#processtimerevents)
+* [function UpdateStatesInterval](#updatestatesinterval)
+* [function Time64](#time64)
+* [function Time](#time)
+* [function BindTime](#bindtime64)
 ### Rendering related
     function ActiveApi: T3DAPI;
     function Inited3D: Boolean;
