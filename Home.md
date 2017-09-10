@@ -1,3 +1,8 @@
 Welcome to the AvalancheProject wiki!
 
 [[Installation|Installation]]
+
+## Contributions
+If you want to contribute to the library here're some things to know:
+* always welcomed!!! (in ways of pull requests, patches or just bug reports)
+* [[Code Conventions]]
