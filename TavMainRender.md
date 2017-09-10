@@ -60,3 +60,29 @@ Number of milliseconds? Seconds? counts? passed since the start.
     function BindTime64: Int64;
 
 Returns the ticks count when then the graphic API was bound
+
+## Window management
+
+### InvalidateWindow
+
+    procedure InvalidateWindow;
+
+Notifies that underlying OS that the system window that is associated with the MainRender must be repainted as soon as possible. The method doesn't call the rendering right away, instead the rendering will occur as soon as possible via message loop used by OS.
+
+### Window
+
+    property Window: TWindow read GetWindow write SetWindow;
+
+Returns/sets associated window Handle. For Windows it's HWND structure.
+
+### WindowSize
+
+    property WindowSize: TVec2i 
+
+Returns the client rectangle, within the window coordinates. If no window is associated returns (0,0) size
+
+### Dispatch
+
+    procedure Dispatch(var message); 
+
+Window-ism to dispatch a TMessage structure
