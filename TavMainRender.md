@@ -3,7 +3,8 @@ It should the first class created in a project, following by the initialization 
 
 Rendering a scene, requires MainRender to perform binding to a window, followed by rendering the scene, blitting buffers and presenting the resulting screen to the user. Finishing the rendering process with unbinding. 
 
-##Methods and  Properties
+## Methods and  Properties
+
 ### Time related
     procedure ProcessTimerEvents;
     property UpdateStatesInterval: Integer read FUPS write FUPS;
@@ -36,16 +37,26 @@ Rendering a scene, requires MainRender to perform binding to a window, followed 
     property WindowSize: TVec2i read GetWindowSize;
  
 ## Time Related ##
-###ProcessTimerEvents
+### ProcessTimerEvents
+
     procedure ProcessTimerEvents;
-###UpdateStatesInterval
+
+### UpdateStatesInterval
+
     property UpdateStatesInterval: Integer read FUPS write FUPS;
-###Time64
+
+### Time64
+
     function Time64: Int64;
+
 Number of milliseconds? Seconds? counts? passed since the start.
-###Time
+### Time
+
     function Time: Double;
+
 Number of milliseconds? Seconds? counts? passed since the start.
-###BindTime64
+### BindTime64
+
     function BindTime64: Int64;
+
 Returns the ticks count when then the graphic API was bound
