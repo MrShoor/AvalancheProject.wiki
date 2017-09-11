@@ -28,6 +28,8 @@ The most common structure used is:
 * **param** - is the additional data about event. It's event dependant
 * **sender** - the source of the event 
 * **result** - the indicator for broadcasting; if setup at true, the broadcasting stops
+
+(if Message structure is event dependent, how can one the engine  "result" to stop the broadcast)
 ## Broadcasting
 
 todo: describe methods
