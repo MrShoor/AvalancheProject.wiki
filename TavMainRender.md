@@ -12,24 +12,24 @@ Rendering a scene, requires MainRender to perform binding to a window, followed 
 * [function Time](#time)
 * [function BindTime](#bindtime64)
 ### Rendering related
-    function ActiveApi: T3DAPI;
-    function Inited3D: Boolean;
-    procedure Init3D();
-    procedure Free3D;
-    function Context: IRenderContext;
-    function  States: IRenderStates;
-    function  Bind: boolean;
-    function  Binded: boolean;
-    procedure Unbind;
+* [function ActiveApi](#activeapi)
+* [function Inited3D](#inited3d)
+* [procedure Init3D](#init3d)
+* [procedure Free3D](#free3d)
+* [function Context](#context)
+* [function States](#states)
+* [function Bind](#bind)
+* [function Binded](#binded)
+* [procedure Unbind](#unbind)
 
-    procedure Clear();
-    procedure Flush;
-    procedure Present;
+* [procedure Clear](#clear)
+* [procedure Flush](#flush)
+* [procedure Present](#present)
 
-    FrameID: Int64 
-    Camera: TavCamera 
-    Projection: TavProjection
-    Cursor: TavCursor 
+* [property FrameID](#frameid)
+* [property Camera](#camera)
+* [property Projection](#projection)
+* [property Cursor](#cursor)
 ### Window management
     procedure InvalidateWindow;
     procedure Dispatch(var message); override;
