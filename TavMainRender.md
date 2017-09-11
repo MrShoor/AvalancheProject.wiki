@@ -95,9 +95,3 @@ Returns/sets associated window Handle. For Windows it's HWND structure.
     property WindowSize: TVec2i 
 
 Returns the client rectangle, within the window coordinates. If no window is associated returns (0,0) size
-
-### Dispatch
-
-    procedure Dispatch(var message); 
-
-Window-ism to dispatch a TMessage structure
