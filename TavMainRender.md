@@ -37,29 +37,44 @@ Rendering a scene, requires MainRender to perform binding to a window, followed 
     property WindowSize: TVec2i read GetWindowSize;
  
 ## Time Related ##
-### ProcessTimerEvents
-
-    procedure ProcessTimerEvents;
-
-### UpdateStatesInterval
-
-    property UpdateStatesInterval: Integer read FUPS write FUPS;
 
 ### Time64
 
     function Time64: Int64;
 
-Number of milliseconds? Seconds? counts? passed since the start.
+Returns number of milliseconds passed since the engine time tracking initialization.
 ### Time
 
     function Time: Double;
 
-Number of milliseconds? Seconds? counts? passed since the start.
+Returns number of seconds (whole second in the integer part, and more precise time in fractal part) passed since the engine time tracking initialization.  
+
 ### BindTime64
 
     function BindTime64: Int64;
 
-Returns the ticks count when then the graphic API was bound
+Returns the milliseconds when then the graphic API was bound
+
+### ProcessTimerEvents
+
+    procedure ProcessTimerEvents;
+
+The method notifies all objects tracking of the timer event (EM_UPS) about the time intervals passed.
+The number of time intervals is measures in UpdateStatesInterval , between the time of the method is called and the last time the method was called. If the number of time intervals is zero, no notifications will go out.
+
+The method is called at least once on binding the renderer. 
+
+### UpdateStatesInterval
+
+    property UpdateStatesInterval: Integer read FUPS write FUPS;
+
+The time interval in milliseconds, to count the number of updates that occurred between ProcessTimerEvent calls.
+
+Default value is 20 mls
+
+For example. If the first ProcessTimeEvents occurred on 100 Mls, the next once occurred on 223 mls, then the number of updates would be equal to: (223 - 100) / 20 = 6 updates.
+
+The lower the value the more often ProcessTimeEvents might be calling time event handlers. That might cause CPU overload, and might be quite often in a useless actions, because the time fraction passed is too low. 
 
 ## Window management
 
