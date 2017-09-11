@@ -6,11 +6,11 @@ Rendering a scene, requires MainRender to perform binding to a window, followed 
 ## Methods and  Properties
 
 ### Time related
-* [function Time64](#time64)
-* [function Time](#time)
-* [function BindTime](#bindtime64)
+* [function Time64](#time64) - returns time in milliseconds
+* [function Time](#time) - returns time in seconds but as float-point value 
+* [function BindTime](#bindtime64) 
 * [procedure ProcessTimerEvents](#processtimerevents)
-* [property UpdateStatesInterval](#updatestatesinterval)
+* [property UpdateStatesInterval](#updatestatesinterval) - timer event interval in milliseconds
 ### Rendering related
 * [function ActiveApi](#activeapi)
 * [function Inited3D](#inited3d)
