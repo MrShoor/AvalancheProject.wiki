@@ -9,7 +9,7 @@ Rendering a scene, requires MainRender to perform binding to a window, followed 
 * [function Time64](#time64)
 * [function Time](#time)
 * [function BindTime](#bindtime64)
-* [function ProcessTimerEvents](#processtimerevents)
+* [procedure ProcessTimerEvents](#processtimerevents)
 * [property UpdateStatesInterval](#updatestatesinterval)
 ### Rendering related
 * [function ActiveApi](#activeapi)
