@@ -58,15 +58,17 @@ Each event is using Mouse event structure (not TavMessage)
 
     TavMouseBtnMessage = packed record
       msg       : Cardinal;
-      button    : integer; // 0=nothing 1=left 2=right 3=middle 4=xbutton1 5=xbutton2
+      button    : integer; 
       xPos      : integer;
       yPos      : integer;
       wheelShift: integer;
       shifts    : TShifts;
-      result    : boolean; //setup at true if message is processing (broadcasting will be stopped)
+      result    : boolean; 
     end;
 
 The event is typically triggered by an underlying operating system to indicate an input action.
+
+For actual values of the fields see [[Input Events|Input Events]]
 
 (...in the rendering engine... yes. But it's for your own convenience!)
 ### EM_KEYDOWN
