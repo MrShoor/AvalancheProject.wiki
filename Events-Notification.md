@@ -71,14 +71,10 @@ The event is typically triggered by an underlying operating system to indicate a
 For actual values of the fields see [[Input Events|Input Events]]
 
 (...in the rendering engine... yes. But it's for your own convenience!)
-### EM_KEYDOWN
-  EM_KEYDOWN           = $0030;
-
-### EM_KEYUP
-  EM_KEYUP             = $0031;
-
-### EM_CHAR
-  EM_CHAR              = $0032;
+### EM_KEYDOWN, EM_KEYUP, EM_CHAR (Keyboard Input)
+    EM_KEYDOWN           = $0030;
+    EM_KEYUP             = $0031;
+    EM_CHAR              = $0032;
 
 ### EM_WINDOWDESTROY
   EM_WINDOWDESTROY     = $0100;
