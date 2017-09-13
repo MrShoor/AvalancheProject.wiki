@@ -5,31 +5,31 @@ Any object inheriting from [[TavObject|TavObject]] within the objects hierarchy 
 
 using [message]((https://www.freepascal.org/docs-html/ref/refsu31.html#x82-1040006.5.7)) keyword to identify the event that the mechanism need to process.
 
-Each event is delivered via TavMessage structure, that contains the information about event
-
 ## Event Message
 
-Each event is provided with an information about it. The information comes as a record (passed via Dispatch call).
+Each event message is record, starting with msg identifier ( 32-bit unsigned integer ).
+msg identifier would specify what the actual message is and the remaining fields must be interpreted of that.
 
-The actual structure of the record is event dependent. 
+    TavSomeMessage = packed record
+      msg   : Cardinal;
+      ... other field
+    end; 
 
-The most common structure used is:
-   
+The most common message structure used is TAvMessage. 
+
     TavMessage = packed record   
       msg    : Cardinal;
+      result : boolean;
       param  : Integer;
       sender : TObject;
-      result : boolean;
     end;
 
-(Why packed? the structure is not serialized; should it be faster for CPU to process an unpacked record?)
-
 * **msg** - contains the code of the event (the engine events are described below)
-* **param** - is the additional data about event. It's event dependant
+* **param** - is the additional data about event. It's event dependent
 * **sender** - the source of the event 
-* **result** - the indicator for broadcasting; if setup at true, the broadcasting stops
+* **result** - the indicate if the message was processed on not
 
-(if Message structure is event dependent, how can one the engine  "result" to stop the broadcast)
+
 ## Broadcasting
 
 todo: describe methods
@@ -45,7 +45,7 @@ Here's the list of basic events
 
     EM_UPS = $0010;
 
-The message is triggered by [[ProcessTimerEvents|TavMainRender#processtimerevents]] method. **param** indicates the number of time intervals passed since the last call of the event. The "logical" time passed could be calculated as [[UpdateStatesInterval|TavMainRender#updatestatesinterval]] * param. 
+The message is triggered by [[ProcessTimerEvents|TavMainRender#processtimerevents]] method, it's using **TAvMessage** to propagate the information. **param** indicates the number of time intervals passed since the last call of the event. The "logical" time passed could be calculated as [[UpdateStatesInterval|TavMainRender#updatestatesinterval]] * param. 
 
 ### EM_MOUSEDOWN, EM_MOUSEUP, EM_MOUSEDBLCLICK, EM_MOUSEMOVE, EM_MOUSEWHEEL (Mouse Input)
     EM_MOUSEDOWN         = $0020;
@@ -95,3 +95,5 @@ The event is typically triggered by an underlying operating system to indicate a
 
 ### EM_EVENTS_END_CONTROLS
   EM_EVENTS_END_CONTROLS   = $02FF;  
+
+
