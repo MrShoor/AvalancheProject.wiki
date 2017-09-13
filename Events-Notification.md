@@ -85,6 +85,7 @@ used **TavMessage**
 
 ### EM_3D_AFTER_INIT
     EM_3D_AFTER_INIT     = $0101;
+The event is fired right after 3d context has been initialized. The event is called during [[Init 3D|#init3d]] call.
 
 ### EM_3D_BEFORE_FREE
     EM_3D_BEFORE_FREE    = $0102;
