@@ -39,7 +39,7 @@ todo: describe methods
 Here's the list of basic events 
 
 ### EM_NONE              
-   EM_NONE = $0000;
+    EM_NONE = $0000;
 
 ### EM_UPS (Process Timer Event)
 
@@ -77,21 +77,25 @@ For actual values of the fields see [[Input Events|Input Events]]
     EM_CHAR              = $0032;
 
 ### EM_WINDOWDESTROY
-  EM_WINDOWDESTROY     = $0100;
+    EM_WINDOWDESTROY     = $0100;
+The notification is sent whenever the system window is being destroyed. The notification message 
+used **TavMessage**
+* **sender** - set to null
+* **param** - (reserved)
 
 ### EM_3D_AFTER_INIT
-  EM_3D_AFTER_INIT     = $0101;
+    EM_3D_AFTER_INIT     = $0101;
 
 ### EM_3D_BEFORE_FREE
-  EM_3D_BEFORE_FREE    = $0102;
+    EM_3D_BEFORE_FREE    = $0102;
 
 ### EM_3D_AFTER_FREE
-  EM_3D_AFTER_FREE     = $0103;
+    EM_3D_AFTER_FREE     = $0103;
 
 ### EM_EVENTS_START_CONTROLS
-  EM_EVENTS_START_CONTROLS = $0200;
+    EM_EVENTS_START_CONTROLS = $0200;
 
 ### EM_EVENTS_END_CONTROLS
-  EM_EVENTS_END_CONTROLS   = $02FF;  
+    EM_EVENTS_END_CONTROLS   = $02FF;  
 
 
