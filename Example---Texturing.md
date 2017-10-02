@@ -36,7 +36,8 @@ Allocating program object and loading from resource named 'base'
     FTexture := TavTexture.Create(FMain);
     FTexture.TargetFormat := TTextureFormat.RGBA;
     FTexture.AutoGenerateMips := True;
-    FTexture.TexData := LoadTexture('..\Media\tig.jpg', SIZE_DEFAULT, SIZE_DEFAULT, TImageFormat.A8R8G8B8);
+    FTexture.TexData := LoadTexture('..\Media\tig.jpg',
+        SIZE_DEFAULT, SIZE_DEFAULT, TImageFormat.A8R8G8B8);
 ### Generate vertex information
     GenCube(H, H, H, 1, 1, vert, ind);
     
