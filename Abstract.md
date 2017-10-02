@@ -13,3 +13,11 @@ Graphical API is available through as [[IRenderContext|IRenderContext]] interfac
 * AfterFree3D
 * Invalidate
 
+### Basis engine objects 
+* TavVerticesBase
+* TavIndicesBase
+* TavStructuredBase
+* TavTextureBase
+* TavUAV
+* TavProgram
+* TavFrameBuffer
