@@ -24,8 +24,12 @@ Camera and projection is setup to show the cube nicely
     FMain.Projection.NearPlane := 0.1;  
 
 ### Allocate a frame buffer
+Framebuffer is allocated with 32-bit color with 32-float depth
+
     FFrameBuffer := Create_FrameBuffer(FMain, [TTextureFormat.RGBA, TTextureFormat.D32f]);
 ### Allocate program
+Allocating program object and loading from resource named 'base'
+
     FProgram := TavProgram.Create(FMain);
     FProgram.Load('base', True);
 ### Create and load texture
