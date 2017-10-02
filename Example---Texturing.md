@@ -1,4 +1,12 @@
 ## Initialization
+The following objects are needed for rendering a texture cube
+* FMain: TavMainRender - the core object for 3d rendering 
+* FProgram: TavProgram - shared program object that performs drawing of 3d-data 
+* FCubeVertices: TavVB - vertex information of 3d-data
+* FCubeIndices: TavIB - indices (faces/polygon) information data of 3d-data
+* FTexture: TavTexture - texture object containing bitmap information for rending
+- FFrameBuffer: TavFrameBuffer - frame buffer object - the target for rendering and later presence on the window
+
 ### Allocate a rendered
     FMain := TavMainRender.Create(Nil);
     FMain.Window := Handle;
