@@ -27,4 +27,4 @@
 ## Initialize camera controller
     cc := TavCameraController.Create(FMain);
     cc.CanRotate := True;
-The allocated controller would accept the mouse input messages and adjust camera position accordingly
+The allocated controller would accept the [[mouse input|Events-Notification#mouse-input-events]] messages and adjust camera position accordingly
