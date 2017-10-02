@@ -12,11 +12,13 @@ The following objects are needed for rendering a texture cube
 
 ### Allocate a rendered
 Initialization of the renderer, binding to a window. (Handle in this case is Win32 HWND object). Init3D() - initialized a 3d graphics (defaulting to OpenGL, since not specified explicitly) 
+
     FMain := TavMainRender.Create(Nil);
     FMain.Window := Handle;
     FMain.Init3D();
       
-Camera is setup to show the cube nicely 
+Camera and projection is setup to show the cube nicely 
+
     FMain.Camera.Eye := Vec(-1.6, 1.4,-2.0);
     FMain.Projection.FarPlane := 10.0;
     FMain.Projection.NearPlane := 0.1;  
