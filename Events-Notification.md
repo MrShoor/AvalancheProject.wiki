@@ -47,7 +47,7 @@ Here's the list of basic events
 
 The message is triggered by [[ProcessTimerEvents|TavMainRender#processtimerevents]] method, it's using **TAvMessage** to propagate the information. **param** indicates the number of time intervals passed since the last call of the event. The "logical" time passed could be calculated as [[UpdateStatesInterval|TavMainRender#updatestatesinterval]] * param. 
 
-### EM_MOUSEDOWN, EM_MOUSEUP, EM_MOUSEDBLCLICK, EM_MOUSEMOVE, EM_MOUSEWHEEL (Mouse Input)
+### Mouse Input Events
     EM_MOUSEDOWN         = $0020;
     EM_MOUSEUP           = $0021;
     EM_MOUSEDBLCLICK     = $0022;
