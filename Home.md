@@ -8,4 +8,4 @@ If you want to contribute to the library here're some things to know:
 * [[Code Conventions]]
 
 ## Examples
-* [[LCL Start|LCL---Start]]
+* [[LCL Start|LCL-Start]]
