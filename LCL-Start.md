@@ -73,8 +73,6 @@ begin
   FMain.Bind;
   try
     FMain.Clear( Vec( 0, 0.75, 0.5, 1)); // Red, Green, Blue and Alpha resulting in greenish fill color
-    //FMain.Clear( Vec(random,random,random, 1)); // WARNING!!! resizing of the window might 
-                                                  // make you sick or cause seizures
     FMain.Present;
   finally
     FMain.Unbind;
