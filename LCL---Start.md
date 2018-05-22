@@ -56,3 +56,37 @@ begin
   end;
 end;
 ```
+
+### Rendering Emptiness of Color
+TavMainRender provide Clear method, to fill out the current rendering target (in our case it's the backbuffer) if a certain color. It also allows to clear other buffers (such as depth buffer, etc..). In this example we simply want to fill out the back buffer with a certain color, before showing it on the screen.
+
+The first parameter accepts TVec4 describing the color.
+There's no (?) function withing Avalanche project itself to conveniently initialize TVec4 structure.
+
+Instead we'd right our own, that accepts R(ed),G(reen) and B(lue) color components as well as would assume that A(lpha) component defaults to 1. 
+The code is of function Vec4RGB is straight forward and is given below.
+
+We add the Clear() method call right before the call to Present() method.
+
+```pascal
+function Vec4RGB(r,g,b: single; alpha: single=1): TVec4;
+begin
+  Result.f[0]:=r;
+  Result.f[1]:=g;
+  Result.f[2]:=b;
+  Result.f[3]:=alpha;
+end;
+
+procedure TForm1.FormPaint(Sender: TObject);
+begin
+  if not Assigned(fMain) then Exit;
+  FMain.Bind;
+  try
+    FMain.Clear( Vec4RGB(0,0.75,0.5)); // greenish fill color
+    // FMain.Clear( Vec4RGB(random,random,random)); // WARNING!!! resizing of the window might make you sick 
+    FMain.Present;
+  finally
+    FMain.Unbind;
+  end;
+end;
+```
