@@ -11,7 +11,16 @@ Open "Project Options" and select "Application".
 On the right side find "For Windows" section and uncheck "Use manifest file to enable themes"
 
 Theme drawing might come in conflict with GAPI drawing (especially OpenGL)
-
+## Units to be used
+The following units needs to be added to uses clause
+```pascal
+uses
+  ...
+ ,avTypes, avRes, mutils;
+```
+* avTypes - in case, apiDX11 is desired to be used
+* avRes - this is where TavMainRender
+* mutils - for Vec() function and TVec4 declaration (in the color related code below)
 ## Initialization and Release
 Declare a TavMainRender object. In this example it would be a field in TForm.
 ```pascal
