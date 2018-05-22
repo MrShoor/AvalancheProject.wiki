@@ -6,26 +6,12 @@ Avalanche only supports Windows at this point.
 ## Start
 Create a New Application project. A project with a single form is what we need.
 
-## Painting and Preventing Background Erase
-We'll attempt to draw within OnPaint (Windows WN_PAINT) event. 
-WinAPI would constantly try to draw the form background and this must be prevented, otherwise it would erase anything drawn by Avalanche project. 
+Open "Project Options" and select "Application".
 
-Add the following method to the form
-```pascal
-  TForm1 = class(TForm)
-    ...
-  public
-    { public declarations }
-    procedure EraseBackground(DC: HDC); override;
-  end
-```
-and implement it as following:
-```pascal
-  procedure TForm1.EraseBackground(DC: HDC);
-  begin
-     // prevent WinAPI from drawing
-  end;
-```
+On the right side find "For Windows" section and uncheck "Use manifest file to enable themes"
+
+Theme drawing might come in conflict with GAPI drawing (especially OpenGL)
+
 ## Initialization and Release
 Declare a TavMainRender object. In this example it would be a field in TForm.
 ```pascal
@@ -34,7 +20,6 @@ Declare a TavMainRender object. In this example it would be a field in TForm.
   public
     { public declarations }
     FMain : TavMainRender; // doesn't have to be a member of TForm, but ok for this example
-    procedure EraseBackground(DC: HDC); override;
   end;
 ```
 
