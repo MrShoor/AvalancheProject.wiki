@@ -25,7 +25,16 @@ For each type, there's always a declared pointer type available. The type name s
 * Arrays of Vectors
 Vector types can be initialized using **Vec()** routines.
 ### Utility functions
-* **function Equal(const v1, v2; AEPS = EPS ): Boolean** - available for Vector and Matrix types - compares two data types and returns true, if they match close enough (the difference is below AEPS parameter). 
+* **function Abs(const v)** - returns a vector with absolute values for each vector component
+* **function Min(const a, b)** - returns the a new vector containing minimum of two vectors components
+* **function Max(const a, b)** - returns the a new vector containing maximum of two vectors components
+* **function Clamp(const v; minval, maxval)** - returns a vector with values clamped to the specified minimum and maximum borders
+* **function Sign(const v)** - returns a vector with each component set to the value of a sign of the passed vector
+* **function Dot(const v1, v2)** - returns dot-product of two vectors
+* **function Cross(const v1, v2)** - returns cross-product of two vectors
+* **function LenSqr(const v): TCompType;**  - returns the square length of a vector
+
+* **function Equal(const v1, v2; AEPS = EPS ): Boolean** - compares two data types and returns true, if they match close enough (the difference is below AEPS parameter). 
 * **procedure Swap(var v1, v2)** - values of the vector variables 
 * **StreamReadVecArr** - available for Vector types only - reads an array of vector from stream
 * **StreamWriteVecArr** - available for Vector types only - writes an array of vector to stream
