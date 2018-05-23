@@ -1,6 +1,7 @@
 There are a number of basic types used across Avalanche Project classes. 
 These types are declare in **mutils** unit. (The Pascal compiler should support "advanced records" aka records with methods in order to compile the unit)
 
+### Variations
 Most of types come in the three basic types: 
 * single - no suffix,
 * integer (signed 32-bit) suffix "i"
@@ -11,6 +12,10 @@ For example, vector type TVec3 (representing 3 coordinates vector) would be avai
 * TVec3i - all 3 vector components are of integer type
 * TVec3s - all 3 vector components are of short type
 * TVec3b - all 3 vector components of type byte.
+For each type, there's always a declared pointer type available. The type name starts with "P", replacing the heading "T"
+* PVec3
+* PVec3i
+etc
 
 ## Vector types
 * TVec2
