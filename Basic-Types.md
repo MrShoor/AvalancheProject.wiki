@@ -14,6 +14,10 @@ For example, vector type TVec3 (representing 3 coordinates vector) would be avai
 * TVec3s - all 3 vector components are of short type
 * TVec3b - all 3 vector components of type byte.
 
+Utility functions, provided for the type would not have a corresponding based type suffix.
+Some scalar functions however would return use the base type as a return type.
+For example SqlLen for a vector of type "short" would be returning "short" length,
+
 For each type, there's always a declared pointer type available. The type name starts with "P", replacing the heading "T"
 * PVec3
 * PVec3i... etc...
@@ -23,8 +27,9 @@ For each type, there's always a declared pointer type available. The type name s
 * TVec3
 * TVec4
 * Arrays of Vectors
-Vector types can be initialized using **Vec()** routines.
+
 ### Utility functions
+* **function Vec(const a,b,c,d)** - returns a vector with initialized values. 
 * **function Abs(const v)** - returns a vector with absolute values for each vector component
 * **function Min(const a, b)** - returns the a new vector containing minimum of two vectors components
 * **function Max(const a, b)** - returns the a new vector containing maximum of two vectors components
