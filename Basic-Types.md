@@ -7,11 +7,13 @@ Most of types come in the three basic types:
 * integer (signed 32-bit) suffix "i"
 * short (signed 16-bit integer) suffix "s"
 * byte (unsigned 6-bit) suffix "b"
+
 For example, vector type TVec3 (representing 3 coordinates vector) would be available in following variations:
 * TVec3 - all 3 vector components are of single type
 * TVec3i - all 3 vector components are of integer type
 * TVec3s - all 3 vector components are of short type
 * TVec3b - all 3 vector components of type byte.
+
 For each type, there's always a declared pointer type available. The type name starts with "P", replacing the heading "T"
 * PVec3
 * PVec3i
