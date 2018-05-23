@@ -28,7 +28,7 @@ Vector types can be initialized using **Vec()** routines.
 * **function Abs(const v)** - returns a vector with absolute values for each vector component
 * **function Min(const a, b)** - returns the a new vector containing minimum of two vectors components
 * **function Max(const a, b)** - returns the a new vector containing maximum of two vectors components
-* **function Clamp(const v; minval, maxval)** - returns a vector with values clamped to the specified minimum and maximum borders
+* **function Clamp(const v; minval, maxval)** - returns a vector with component values clamped to the specified minimum and maximum borders
 * **function Sign(const v)** - returns a vector with each component set to the value of a sign of the passed vector
 * **function Dot(const v1, v2)** - returns dot-product of two vectors
 * **function Cross(const v1, v2)** - returns cross-product of two vectors
