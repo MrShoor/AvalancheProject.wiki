@@ -16,9 +16,7 @@ For example, vector type TVec3 (representing 3 coordinates vector) would be avai
 
 For each type, there's always a declared pointer type available. The type name starts with "P", replacing the heading "T"
 * PVec3
-* PVec3i
-
-etc
+* PVec3i... etc...
 
 ## Vector types
 * TVec2
