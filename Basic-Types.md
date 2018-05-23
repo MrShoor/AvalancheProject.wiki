@@ -47,8 +47,8 @@ A color is typically passed as float-point 4-components parameter, thus **TVec4*
 * TMat4
 * Arrays of Matrix 
 ### Utility functions 
-* **function Transpose(const m1) ** - returns a transpose matrix of the given matrix 
-* **function Det(const m1) ** - returns determinant for the given matrix
+* **function Transpose(const m1)** - returns a transpose matrix of the given matrix 
+* **function Det(const m1)** - returns determinant for the given matrix
 * **function Equal(const v1, v2; AEPS = EPS ): Boolean** - compares corresponding elements of matrix, returns true, if they match close enough (the difference is below AEPS parameter). 
 * **procedure Swap(var v1, v2)** - swaps values of matrix variables
 
