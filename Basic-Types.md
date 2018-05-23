@@ -13,5 +13,11 @@ These types are declare in **mutils** unit. (The Pascal compiler should support 
 * TMat4
 * Arrays of Matrix 
 
+## Utility functions
+The functions are available for various types of data. The number of overloaded types is available
+### Swap(var v1, v2) - available for Vectors and Matrix types - swaps to variables the value of v1 is copied to v2 and v2 is copied to v1
+### StreamReadVecArr - available for Vector types only - reads an array of vector from stream
+### StreamWriteVecArr - available for Vector types only - writes an array of vector to stream
+
 ## Colors 
 A color is typically passed as float-point 4-components parameter, thus **TVec4** class is used. The values are populated in the RGBA order.
