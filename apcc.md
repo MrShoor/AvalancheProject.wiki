@@ -10,4 +10,4 @@ clean - is an optional parameter, indicating that... to be developed. (if specif
 
 The result of the file are compiled shader files and .rc file, that could be used for Delphi/Lazarus Project inclusion.
 
-##Task File Format
+## Task File Format
