@@ -11,7 +11,7 @@ If you want to contribute to the library here're some things to know:
 
 ### DirectX
 
-* DirectX 11.0 level Video Card (a lower card would fall back to WARP (software) rasterizer)
+* DirectX 11.0 level Video Card (a lower card should fall back to WARP (software) rasterizer)
 
 ## Examples
 * [[LCL Start|LCL-Start]]
